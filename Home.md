@@ -2,7 +2,7 @@ Welcome to the robot-arms wiki! This project is made by: Anthony Slas and Mark D
 
 **Table of Contents**  
 [Home](https://github.com/mdable2/robot-arms/wiki)  
-[Design and Timeline](https://github.com/mdable2/robot-arms/wiki/Design-and-Timeline)
-[Materials](https://github.com/mdable2/robot-arms/wiki/Materials)
-[Project Abstract](https://github.com/mdable2/robot-arms/wiki/Project-Abstract)
-[Resources](https://github.com/mdable2/robot-arms/wiki/Resources)
+[Design and Timeline](https://github.com/mdable2/robot-arms/wiki/Design-and-Timeline)  
+[Materials](https://github.com/mdable2/robot-arms/wiki/Materials)  
+[Project Abstract](https://github.com/mdable2/robot-arms/wiki/Project-Abstract)  
+[Resources](https://github.com/mdable2/robot-arms/wiki/Resources)  
