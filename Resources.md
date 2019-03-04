@@ -7,8 +7,8 @@
 **Wi-Fi Tutorials**  
 [Wi-Fi Introduction](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide)
 
-**Robot Arm Kit Tutorials**
-[Build Instructions](http://www.microbotlabs.com/armuno-2.0-desktop-robotic-arm-kit.html)
+**Robot Arm Kit Tutorials**  
+[Build Instructions](http://www.microbotlabs.com/armuno-2.0-desktop-robotic-arm-kit.html)  
 
 **Supplies**  
 [Robot Arm Kit](https://www.amazon.com/gp/product/B00X3C3ZFO/ref=ox_sc_mini_detail?ie=UTF8&psc=1&smid=)  
