@@ -11,7 +11,7 @@
 [Build Instructions](http://www.microbotlabs.com/armuno-2.0-desktop-robotic-arm-kit.html)  
 
 **Electromagnet Module**  
-[
+[Module Wiki](https://wiki.keyestudio.com/KS0320_Keyestudio_Electromagnet_Module_(Black_and_Environmental-friendly)#Example_Code)
 
 **Supplies**  
 [Robot Arm Kit](https://www.amazon.com/gp/product/B00X3C3ZFO/ref=ox_sc_mini_detail?ie=UTF8&psc=1&smid=)  
