@@ -10,6 +10,10 @@
 **Robot Arm Kit Tutorials**  
 [Build Instructions](http://www.microbotlabs.com/armuno-2.0-desktop-robotic-arm-kit.html)  
 
+**Electromagnet Module**  
+[
+
 **Supplies**  
 [Robot Arm Kit](https://www.amazon.com/gp/product/B00X3C3ZFO/ref=ox_sc_mini_detail?ie=UTF8&psc=1&smid=)  
 [Wi-Fi Module](https://www.adafruit.com/product/2471)  
+[Electromagnet Module](https://www.amazon.com/KEYESTUDIO-Electromagnet-Module-Arduino-Environmental-Friendly/dp/B07H3V8N2Q/ref=sr_1_1?keywords=electromagnet+for+arduino&qid=1552575073&s=gateway&sr=8-1)
