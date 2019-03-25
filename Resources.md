@@ -5,7 +5,7 @@
 [Robotic Arm Controlled By Android App](https://www.instructables.com/id/Easy-to-Build-and-Programmable-Robotic-Arm/)  
 
 **Wi-Fi Tutorials**  
-[Wi-Fi Introduction](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide)
+[Wi-Fi Introduction](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide)  
 [ESP8266 Basic Web Server](https://tttapa.github.io/ESP8266/Chap01%20-%20ESP8266.html)
 
 **Robot Arm Kit Tutorials**  
