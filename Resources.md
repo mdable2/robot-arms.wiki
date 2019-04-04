@@ -6,7 +6,8 @@
 
 **Wi-Fi Tutorials**  
 [Wi-Fi Introduction](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide)  
-[ESP8266 Basic Web Server](https://tttapa.github.io/ESP8266/Chap01%20-%20ESP8266.html)
+[ESP8266 Basic Web Server](https://tttapa.github.io/ESP8266/Chap01%20-%20ESP8266.html)  
+[Python Sockets](https://realpython.com/python-sockets/)
 
 **Robot Arm Kit Tutorials**  
 [Build Instructions](http://www.microbotlabs.com/armuno-2.0-desktop-robotic-arm-kit.html)  
